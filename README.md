@@ -14,5 +14,7 @@ e<img width="1920" height="990" alt="截图 2026-08-12 20-05-51" src="https://gi
 
 用法：
 pip install -r ./requirements.txt
+
+
 python3 main.py login (登录)
 
