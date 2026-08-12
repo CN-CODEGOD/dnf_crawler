@@ -1,6 +1,8 @@
 # dnf_crawler
 
-新助力活动：https://dnf.qq.com/cp/celebration/，每人80r红包，都可以领
+新助力活动：https://dnf.qq.com/cp/celebration/
+
+每人80r红包，都可以领
 
 e<img width="1920" height="990" alt="截图 2026-08-12 20-05-51" src="https://github.com/user-attachments/assets/c1039a59-f723-4271-9e2f-3c242ca46f47" />
 
